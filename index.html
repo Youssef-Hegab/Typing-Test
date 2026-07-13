@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" ><!-- style="background-color: #333;" -->
+<head>
+    <meta charset="UTF-8" />
+    <title>Learn JavaScript</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+</head>
+
+<!-- <body  >style="height: 500px" -->
+<body>
+
+    <p class="parg">A quiet place to type</p>
+    <h1 class="title">Typing <span>Test</span></h1>
+
+    <!-- Start Container -->
+    <div class="container">
+        <h3 class="smallTxt">Select mode & time</h3> 
+
+
+
+        <!-- Start Mode & Time Selection -->
+
+        <div class="mode-time-container ">
+
+            <div class="mode-Info mtSection">
+                <span>Mode</span>
+                <div class="mode">
+                    <button class="normal btn default" data-mode="easy">Normal</button>
+                    <button class="medium btn" data-mode="medium">Medium</button>
+                    <button class="hard btn" data-mode="hard">Hard</button>
+                </div>
+            </div>
+        
+            <div class="time-Info mtSection">
+                <span>Time</span>
+                <div class="time">
+                    <button class="tenS btn default" data-timer="10">10s</button>
+                    <button class="thirdS btn" data-timer="30">30s</button>
+                    <button class="oneM btn" data-timer="60">60s</button>
+                    <button class="tenM btn" data-timer="600">10m</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- End Mode & Time Selection -->
+
+
+
+
+
+
+
+
+        <!-- Start Timer  -->
+        <div class="timer">
+
+            <div class="border"></div>
+
+            <div class="timeleft">
+                <div class="counter"></div>
+                <div class="seconds smallTxt">Seconds</div>
+            </div>
+
+        </div>
+
+        <!-- End Timer  -->
+
+
+
+
+
+
+
+
+        <!-- Start TextArea -->
+        <div class="txtTest"></div>
+        
+        <div class="separator"></div>
+        
+        <textarea class="userTxt" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" inputmode="text"></textarea>
+
+        <!-- End TextArea -->
+
+
+
+
+
+
+
+
+
+
+        <!-- Start Restart and typing  -->
+        
+        <div class="typing-restart">
+            <span class="typing smallTxt">Start Typing...</span>
+            <button class="restart btn ">Restart</button>
+        </div>
+        <!-- Start Restart and typing  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Start Score -->
+        <div class="score-session timefinish">
+            <h3>Session complete</h3>
+
+            <div class="score-info">
+
+                <div class="score">
+                    <div class="score-number"></div>
+                    <div class="score-word smallTxt">Correct Words</div>
+                </div>
+
+                <div class="accuracy">
+                    <div class="accuracy-number"></div>
+                    <div class="accuracy-word smallTxt" >Accuracy</div>
+                </div>
+
+
+                <div class="wpm">
+                    <div class="wpm-number"></div>
+                    <div class="wpm-word smallTxt" >
+                        WPM
+                        <i class="fa-regular fa-circle-question wmp-toggle"></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>  
+        <!-- End Score -->
+
+
+
+        <!-- Start WPM Info -->
+        <div class="wpm-info timefinish">
+            <p>WPM (Words Per Minute) is the standard measure of typing speed.</p>
+            <ul>
+                <li>
+                        <span class="tier-label">Beginner</span>
+                        <span class="tier-range">20 WPM</span>
+                </li>
+
+                <li>
+                    <span class="tier-label">Average</span>
+                    <span class="tier-range">40 WPM</span>
+                </li>
+
+                <li>
+                    <span class="tier-label">Good</span>
+                    <span class="tier-range">60 WPM</span>
+                </li>
+
+                <li>
+                    <span class="tier-label">Very fast</span>
+                    <span class="tier-range">80–100 WPM</span>
+                </li>
+                
+                <li>
+                    <span class="tier-label">Expert</span>
+                    <span class="tier-range">120+ WPM</span>
+                </li>
+
+            </ul>
+        </div>
+        <!-- End WPM Info -->
+
+
+
+
+
+    </div>
+    <!-- End Container -->
+
+
+
+
+
+
+
+    <script src="test.js"></script>
+    <!-- <script src="main.js"></script> -->
+</body>
+</html>
